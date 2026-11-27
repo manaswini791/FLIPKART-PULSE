@@ -108,6 +108,29 @@ Power BI file: `powerbi/FLIPKART_PULSE_Dashboard.pbix`
 
 The Customer Experience page does not claim actual returns or RTO analysis because the dataset does not provide comprehensive return, RTO or refund records.
 
+## Power BI Dashboard Showcase
+
+### 1. Executive Operations Command Centre
+
+![Executive Dashboard](visualizations/dashboard/01_executive_dashboard.png)
+
+### 2. Delivery & Logistics Intelligence
+
+![Delivery Dashboard](visualizations/dashboard/02_delivery_dashboard.png)
+
+### 3. Customer Experience
+
+![Customer Experience Dashboard](visualizations/dashboard/03_customer_experience.png)
+
+### 4. Predictive Risk & Decision Intelligence
+
+![Predictive Risk Dashboard](visualizations/dashboard/04_predictive_risk.png)
+
+These dashboards use the Brazilian Olist e-commerce benchmark dataset.
+The Customer Experience page analyses reviews, satisfaction and
+payment behaviour; it does not represent comprehensive returns or RTO.
+The predictive model is experimental and is not production-ready.
+
 ## SQL Analytics
 
 Six SQL scripts are included:
