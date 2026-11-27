@@ -1,0 +1,2 @@
+total_orders,delivered_orders,non_delivered_orders,trusted_delivered_orders,on_time_orders,late_orders,on_time_percentage,late_percentage,average_delivery_days
+99441,96478,2963,96282,88459,7823,91.87,8.13,12.57

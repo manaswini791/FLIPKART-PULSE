@@ -1,0 +1,23 @@
+{
+    "project": "FLIPKART PULSE",
+    "dataset": "Olist Brazilian E-commerce Benchmark",
+    "selected_model": "Logistic Regression",
+    "split": "70% train, 10% validation, 20% test",
+    "threshold": 0.68,
+    "training_records": 67397,
+    "validation_records": 9628,
+    "testing_records": 19257,
+    "features": [
+        "item_count",
+        "seller_count",
+        "total_price",
+        "total_freight",
+        "seller_state",
+        "customer_state",
+        "purchase_hour",
+        "purchase_day",
+        "purchase_month",
+        "estimated_delivery_days"
+    ],
+    "note": "Benchmark results, not actual Flipkart predictions."
+}

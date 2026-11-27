@@ -1,0 +1,29 @@
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# DuckDB databases and temporary files
+database/*.duckdb
+database/*.duckdb.wal
+database/*.wal
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

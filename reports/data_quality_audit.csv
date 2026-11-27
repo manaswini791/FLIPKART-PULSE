@@ -1,0 +1,35 @@
+category,check,issue_count
+Duplicate checks,Duplicate customer IDs,0
+Duplicate checks,Duplicate order IDs,0
+Duplicate checks,Duplicate product IDs,0
+Duplicate checks,Duplicate seller IDs,0
+Duplicate checks,Duplicate order-item composite keys,0
+Duplicate checks,Duplicate payment composite keys,0
+Duplicate checks,Duplicate review IDs,789
+Missing identifiers,Missing customer IDs,0
+Missing identifiers,Missing order IDs,0
+Missing identifiers,Missing product IDs,0
+Missing identifiers,Missing seller IDs,0
+Missing identifiers,Missing order-item IDs,0
+Relationship checks,Orders with unknown customers,0
+Relationship checks,Order items with unknown orders,0
+Relationship checks,Order items with unknown products,0
+Relationship checks,Order items with unknown sellers,0
+Relationship checks,Payments with unknown orders,0
+Relationship checks,Reviews with unknown orders,0
+Business value checks,Negative product prices,0
+Business value checks,Negative freight values,0
+Business value checks,Negative payment values,0
+Business value checks,Invalid review scores,0
+Business value checks,Invalid order statuses,0
+Business value checks,Invalid payment installments,0
+Timestamp checks,Approval before purchase,0
+Timestamp checks,Carrier delivery before purchase,166
+Timestamp checks,Customer delivery before carrier delivery,23
+Timestamp checks,Customer delivery before purchase,0
+Timestamp checks,Estimated delivery before purchase,0
+Timestamp checks,Review response before review creation,0
+Status consistency,Delivered orders missing customer timestamp,8
+Status consistency,Non-delivered orders with customer timestamp,6
+Status consistency,Delivered orders missing carrier timestamp,2
+Status consistency,Delivered orders missing approval timestamp,14
