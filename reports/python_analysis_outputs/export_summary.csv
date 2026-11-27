@@ -1,0 +1,10 @@
+file_name,rows,columns,file_size_kb
+category_performance.csv,74,6,2.98
+customer_satisfaction.csv,2,5,0.15
+data_quality_summary.csv,5,3,0.15
+database_inventory.csv,36,3,1.21
+delivery_performance_kpis.csv,1,9,0.21
+freight_analysis.csv,4,6,0.27
+payment_analysis.csv,4,6,0.29
+seller_performance.csv,2965,8,189.26
+state_performance.csv,27,6,0.83

@@ -1,0 +1,37 @@
+table_schema,table_name,table_type
+analytics,vw_category_performance,VIEW
+analytics,vw_customer_dimension,VIEW
+analytics,vw_customer_satisfaction,VIEW
+analytics,vw_executive_kpis,VIEW
+analytics,vw_freight_analysis,VIEW
+analytics,vw_order_fact,VIEW
+analytics,vw_order_item_fact,VIEW
+analytics,vw_payment_analysis,VIEW
+analytics,vw_product_dimension,VIEW
+analytics,vw_seller_dimension,VIEW
+analytics,vw_seller_order_fact,VIEW
+analytics,vw_seller_performance,VIEW
+analytics,vw_state_performance,VIEW
+raw,category_translation,BASE TABLE
+raw,customers,BASE TABLE
+raw,geolocation,BASE TABLE
+raw,order_items,BASE TABLE
+raw,orders,BASE TABLE
+raw,payments,BASE TABLE
+raw,products,BASE TABLE
+raw,reviews,BASE TABLE
+raw,sellers,BASE TABLE
+staging,category_order_performance,BASE TABLE
+staging,category_translation,BASE TABLE
+staging,customers,BASE TABLE
+staging,geolocation,BASE TABLE
+staging,order_items,BASE TABLE
+staging,order_review_summary,BASE TABLE
+staging,order_shipping_metrics,BASE TABLE
+staging,orders,BASE TABLE
+staging,orders_quality,BASE TABLE
+staging,payments,BASE TABLE
+staging,products,BASE TABLE
+staging,reviews,BASE TABLE
+staging,seller_order_performance,BASE TABLE
+staging,sellers,BASE TABLE

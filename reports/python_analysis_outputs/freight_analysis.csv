@@ -1,0 +1,5 @@
+freight_cost_band,trusted_orders,late_orders,late_delivery_percentage,average_total_freight,average_product_value
+Below 5%,4056,341,8.41,20.31,655.79
+5% to 10%,11159,929,8.33,19.59,263.44
+20% and above,53429,4378,8.19,24.68,67.91
+10% to 20%,27638,2175,7.87,20.76,143.63

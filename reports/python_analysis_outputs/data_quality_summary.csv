@@ -1,0 +1,6 @@
+refined_delivery_status,total_orders,trusted_orders
+ON_TIME,88459,88459
+LATE,7823,7823
+NOT_DELIVERED,2963,0
+INVALID_TIMELINE,188,0
+UNKNOWN,8,0
